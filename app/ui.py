@@ -18,8 +18,8 @@ if "chat_history" not in st.session_state:
 query = st.chat_input("Enter your question: E.g., Why did the Roman Empire fall?")
 
 if query:
-    with st.spinner("Searching..."):
-        results = get_results(query)
+    # Always perform a fresh search for every question
+    results = get_results(query)
 
     if not results:
         st.error("No results found.")
