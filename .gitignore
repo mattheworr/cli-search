@@ -1,0 +1,19 @@
+# Bytecode cache
+__pycache__/
+app/__pycache__/
+
+# Environment
+.env
+
+# Jupyter/IPython
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# Streamlit config/state
+.streamlit/
